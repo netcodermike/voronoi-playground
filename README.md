@@ -18,7 +18,7 @@ Start with the provided example. Adjust the controls and select **Update** to re
 
 ## Method
 
-Every point is assigned to its nearest site by Euclidean distance. Drag a site, or select Probe distances to compare the distances from a point.
+Use **Distance metric** to compare the straight-line Euclidean and axis-aligned Manhattan regions. Drag a site, or select **Probe distances** to compare distances and see exact ties. With the canvas focused, arrow keys move the probe in probe mode and the first site in drag mode.
 
 ## Verify
 
