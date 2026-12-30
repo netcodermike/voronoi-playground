@@ -11,7 +11,7 @@ Move sites and watch the nearest-neighbor regions change.
 Serve the repository with Python 3, then open http://127.0.0.1:8000/ in a current browser.
 
 ```sh
-python -m http.server 8000 --bind 127.0.0.1
+python serve.py
 ```
 
 Start with the provided example. Adjust the controls and select **Update** to recompute. Sliders refresh the result as you move them.
@@ -23,3 +23,11 @@ Use **Distance metric** to compare the straight-line Euclidean and axis-aligned 
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+## Region coverage · sampled area
+
+Choose a site, then focus the map and move it with arrow keys. See its share of the rendered samples, using the same first-site tie rule as the map.
+
+Run `node --test insight.test.mjs` for additional checks.
+
+![Example of the new controls](docs/study.webp)
